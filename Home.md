@@ -1,9 +1,11 @@
-### KW세미콜론 
-> '일상생활 중 건강모니터링을 위한 생체신호 딥러닝 분석 연구'<br/>
-  신호분석팀 (방소윤, 공정민)  
+# 일상생활 중 건강모니터링을 위한 생체신호 딥러닝 분석 연구
+⚠ 이 프로젝트는 한국저작권위원회에 저작권이 등록된 소스코드로, 재사용 및 배포가 어렵습니다. ⚠
+( ⚠ This project is a source code copyrighted by the Korea Copyright Commission, and it is difficult to reuse and distribute yet. ⚠ )
 
-* 개발 환경 : MATLAB
-* 사용 함수 : MEMD , IIR FILTER 관련 필터디자이너 함수
+- 신호분석
+- 개발자 : 방소윤 (BangSoYoon) , 공정민(KongJeongMin)
+- SW개발환경 (툴,언어) : MATLAB
+- 사용 함수 : MEMD , IIR FILTER 관련 필터디자이너 함수
 
 1. 개발
 > * MATLAB
